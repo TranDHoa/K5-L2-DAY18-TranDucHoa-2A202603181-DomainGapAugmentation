@@ -1,0 +1,16 @@
+{
+  "note": "Sử dụng Histogram Matching để điều chỉnh phân bố màu sắc ảnh mô phỏng gần với ảnh thật, nhằm giảm Domain Gap.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

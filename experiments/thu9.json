@@ -1,0 +1,16 @@
+{
+  "note": "Ket hop Copy-Paste Person va imgsz 640 de cai thien AP50 va kha nang phat hien nguoi.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

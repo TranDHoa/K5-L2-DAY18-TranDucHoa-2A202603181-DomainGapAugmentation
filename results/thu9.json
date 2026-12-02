@@ -1,0 +1,83 @@
+{
+  "name": "thu9",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Ket hop Copy-Paste Person va imgsz 640 de cai thien AP50 va kha nang phat hien nguoi.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {
+      "copies": 2,
+      "apply_to": "real",
+      "paste_person": 3
+    },
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 60
+  },
+  "device": "0",
+  "train_seconds": 60,
+  "labels": "e4be538f64ba",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 12,
+        "fp": 16,
+        "ap50": 41.2,
+        "recall": 54.5,
+        "precision": 42.9
+      },
+      "car": {
+        "support": 97,
+        "tp": 66,
+        "fp": 10,
+        "ap50": 75.2,
+        "recall": 68.0,
+        "precision": 86.8
+      },
+      "all": {
+        "support": 119,
+        "tp": 78,
+        "fp": 26,
+        "ap50": 58.2,
+        "recall": 65.5,
+        "precision": 75.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

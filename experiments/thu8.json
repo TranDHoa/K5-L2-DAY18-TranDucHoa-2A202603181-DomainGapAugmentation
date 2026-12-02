@@ -1,0 +1,12 @@
+{
+  "note": "Giam freeze tu 10 xuong 5 de mo hinh co the hoc them dac trung cua du lieu giao thong that.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 5
+}

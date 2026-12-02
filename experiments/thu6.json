@@ -1,0 +1,16 @@
+{
+  "note": "Copy-Paste Person tren anh train that de tang so luong mau nguoi va cai thien AP50 person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

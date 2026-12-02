@@ -1,0 +1,12 @@
+{
+  "note": "Tang so lan lap anh that len 3 de tang anh huong cua du lieu that va giam domain gap.",
+  "real": 3,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Tang imgsz tu 480 len 640 de cai thien kha nang phat hien vat the nho.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}
