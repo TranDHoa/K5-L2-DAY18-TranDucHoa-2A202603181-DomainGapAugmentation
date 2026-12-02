@@ -1,7 +1,8 @@
 # Báo cáo Day 18
 
 Mã số: 2A202603181  
-Link fork GitHub: https://github.com/TranDHoa/K5-L2L3-Lab-Day18-TranDucHoa-2A202603181-DomainGap-Augmentation  
+Link fork GitHub: https://github.com/TranDHoa/K5-L2-DAY18-TranDucHoa-2A202603181-DomainGapAugmentation  
+
 Nơi train và thiết bị (CPU/GPU): Google Colab, GPU (các kết quả cuối cùng), seed = 0.
 
 ## 1. Dữ liệu và rà nhãn
